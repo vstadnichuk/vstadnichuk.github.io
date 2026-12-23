@@ -1,9 +1,13 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - google297f8854991e6f8b.html
 
 website:
   title: "Vladimir Stadnichuk"
+  site-url: "https://vstadnichuk.github.io"
+  description: "Vladimir Stadnichuk – Researcher at the University of Kassel specializing in bilevel optimization, operations research, and mathematical programming."
 
   navbar:
     left:
